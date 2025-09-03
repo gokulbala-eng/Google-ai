@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Gemini AI Chatbot",
+  "description": "A fully functional and aesthetically pleasing AI chatbot powered by the Gemini API. It features real-time streaming responses and a unique 'View Code' feature that displays the application's own source code.",
+  "requestFramePermissions": []
+}
